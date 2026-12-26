@@ -1,41 +1,41 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dr3x0n"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=dr3x0n&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F248777025%3Fu%3Defd19ba2fc983707b3044b361891c193d391d68b%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=dr3x0n&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F248777025%3Fu%3Defd19ba2fc983707b3044b361891c193d391d68b%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of dr3x0n's projects" />
-</picture></a>
+DR3X0N
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=dr3x0n&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=dr3x0n&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=8B3DFF&center=true&vCenter=true&width=600&lines=Cybersecurity+%26+Computer+Engineering;Offensive+Security;Software+Engineering;AI+Engineering+%26+Automation" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-8B3DFF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/BUILDING-TECHNOLOGY-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-10B981?style=flat-square"/>
+</p><p align="center">
+  <i>Think deeper. Build smarter. Secure everything.</i>
+</p>---
 
-<a href="https://github.com/dr3x0n">GitHub</a>
+About
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=dr3x0n&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=dr3x0n&mode=dark&v=2026-11-11" width="100%" alt="About dr3x0n: Open-source maintainer" />
-</picture>
+Computer Engineering student passionate about understanding, building and securing digital systems.
 
-### Up close
+- Cybersecurity & Penetration Testing
+- Web Security & Vulnerability Assessment
+- Software Development
+- AI Engineering & Automation
+- Cyber Club DIT — Offensive Security Leader
 
-<a href="https://github.com/dr3x0n/me"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=dr3x0n&i=0&r=me&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=dr3x0n&i=0&r=me&mode=dark&v=2026-11-11" width="49%" alt="me: " /></picture></a> <a href="https://github.com/dr3x0n/CCD_HACKBOX"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=dr3x0n&i=1&r=CCD_HACKBOX&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=dr3x0n&i=1&r=CCD_HACKBOX&mode=dark&v=2026-11-11" width="49%" alt="CCD_HACKBOX: An intentionally vulnerable Linux virtual machine for hands-on cybersecurity training, penetration testing, vulnerability assessment, and privilege escalation." /></picture></a>
-<a href="https://github.com/dr3x0n/dr3x0n"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=dr3x0n&i=2&r=dr3x0n&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=dr3x0n&i=2&r=dr3x0n&mode=dark&v=2026-11-11" width="49%" alt="dr3x0n: " /></picture></a>
+Technologies
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=dr3x0n&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=dr3x0n&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css,linux,bash,docker,git,github,vscode&theme=dark" />
+</p>Connect
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dr3x0n">GitSkins</a></sub>
-
-<!-- gitskins:architecture -->
-### How [dr3x0n](https://github.com/dr3x0n/dr3x0n) works
-
-This repository is a GitHub profile README for dr3x0n, not a software product, so there is no runtime workflow to map.
-
-<a href="https://github.com/dr3x0n/dr3x0n"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=dr3x0n&amp;repo=dr3x0n&amp;theme=dark&amp;v=1798269571357">
-  <img alt="Architecture diagram of dr3x0n/dr3x0n" src="https://www.gitskins.com/api/repo-diagram/image?owner=dr3x0n&amp;repo=dr3x0n&amp;theme=light&amp;v=1798269571357">
-</picture></a>
-
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
-<!-- /gitskins:architecture -->
+<p align="center">
+  <a href="https://github.com/dr3x0n">
+    <img src="https://img.shields.io/badge/GitHub-DR3X0N-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/derek-elvis/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:drexonkelvix@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+  </a>
+</p><p align="center">
+  <sub>DR3X0N © 2026 · Engineering the future.</sub>
+</p>
