@@ -1,4 +1,4 @@
-<div align="center"><img src="https://raw.githubusercontent.com/dr3x0n/dr3x0n/main/drexon9.svg" width="100%" alt="dr3x0n banner"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Computer+Engineering+Student;Cybersecurity+%7C+Software+Development;AI+Engineering+%26+Automation" alt="Typing SVG"/><br/><img src="https://raw.githubusercontent.com/dr3x0n/dr3x0n/main/avatar.png" width="150" alt="dr3x0n avatar"/></div>---
+<div align="center"><img src="https://raw.githubusercontent.com/dr3x0n/dr3x0n/main/drexon.svg" width="100%" alt="dr3x0n"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Computer+Engineering+Student;Cybersecurity+%7C+Software+Development;AI+Engineering+%26+Automation" alt="Typing SVG"/><br/><img src="https://raw.githubusercontent.com/dr3x0n/dr3x0n/main/file_00000000e36c9211964e821d777fc8c6.png" width="150" alt="dr3x0n avatar"/></div>---
 
 About
 
