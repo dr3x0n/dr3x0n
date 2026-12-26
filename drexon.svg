@@ -1,0 +1,105 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1600" height="450" viewBox="0 0 1600 450">
+
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#05080D"/>
+    <stop offset="1" stop-color="#0C1625"/>
+  </linearGradient>
+
+  <linearGradient id="accent">
+    <stop stop-color="#087BFF"/>
+    <stop offset="0.5" stop-color="#00D9FF"/>
+    <stop offset="1" stop-color="#168BFF"/>
+  </linearGradient>
+
+  <radialGradient id="glow">
+    <stop stop-color="#00D9FF" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#087BFF" stop-opacity="0"/>
+  </radialGradient>
+
+  <clipPath id="avatarClip">
+    <circle cx="1200" cy="220" r="155"/>
+  </clipPath>
+</defs>
+
+<rect width="1600" height="450" fill="url(#bg)"/>
+<circle cx="1200" cy="220" r="350" fill="url(#glow)"/>
+
+<g stroke="#00D9FF" stroke-opacity=".09" fill="none">
+  <path d="M0 100L250 0"/>
+  <path d="M0 135L300 0"/>
+  <path d="M1300 450L1600 150"/>
+  <path d="M1360 450L1600 210"/>
+</g>
+
+<!-- DR3X0N BRANDING -->
+<g font-family="Arial, Helvetica, sans-serif">
+
+  <text x="130" y="105"
+        fill="#00D9FF"
+        font-family="monospace"
+        font-size="15"
+        letter-spacing="5">
+    INDEPENDENT TECHNICAL WORKSPACE
+  </text>
+
+  <text x="115" y="230"
+        font-size="120"
+        font-weight="800"
+        letter-spacing="-5"
+        fill="#F5F7FA">
+    dr3x<tspan fill="#00D9FF">0</tspan>n
+  </text>
+
+  <rect x="120" y="253" width="650" height="4"
+        fill="url(#accent)"/>
+
+  <text x="120" y="305"
+        fill="#00D9FF"
+        font-family="monospace"
+        font-size="20"
+        letter-spacing="4">
+    COMPUTER ENGINEERING
+  </text>
+
+  <text x="120" y="344"
+        fill="#F5F7FA"
+        font-family="monospace"
+        font-size="20"
+        letter-spacing="4">
+    CYBERSECURITY / SOFTWARE
+  </text>
+
+  <text x="120" y="395"
+        fill="#899CAF"
+        font-size="19">
+    Build. Test. Understand. Secure.
+  </text>
+</g>
+
+<!-- YOUR PROFILE PICTURE -->
+<circle cx="1200" cy="220" r="166"
+        fill="#00D9FF" opacity=".15"/>
+
+<circle cx="1200" cy="220" r="160"
+        fill="#05080D" stroke="#00D9FF" stroke-width="4"/>
+
+<image
+  xlink:href="https://raw.githubusercontent.com/itsdrexonkelvix905/itsdrexonkelvix905/main/avatar.png"
+  x="1045" y="65"
+  width="310" height="310"
+  preserveAspectRatio="xMidYMid slice"
+  clip-path="url(#avatarClip)"/>
+
+<circle cx="1200" cy="220" r="155"
+        fill="none" stroke="#00D9FF"
+        stroke-width="3"/>
+
+<!-- Bottom accent -->
+<rect y="444" width="1600" height="6" fill="#101B29"/>
+<rect y="444" width="270" height="6" fill="url(#accent)"/>
+
+</svg>
