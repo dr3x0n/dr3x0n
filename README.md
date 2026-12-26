@@ -6,9 +6,7 @@ Computer Engineering student passionate about Cybersecurity, Software Developmen
 
 Tech Stack
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css,linux,docker,git,github,vscode&theme=dark" alt="Tech Stack"/>
-</div>Connect
+<div align="center"><img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css,linux,docker,git,github,vscode&theme=dark" alt="Tech Stack"/></div>Connect
 
 <div align="center"><a href="https://github.com/itsdrexonkelvix905"><img src="https://img.shields.io/badge/GitHub-080B12?style=for-the-badge&logo=github&logoColor=00D9FF"/></a>
 <a href="https://www.linkedin.com/in/derek-elvis/"><img src="https://img.shields.io/badge/LinkedIn-080B12?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/></a>
