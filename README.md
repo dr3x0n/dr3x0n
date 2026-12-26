@@ -1,7 +1,9 @@
 DR3X0N
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=8B3DFF&center=true&vCenter=true&width=600&lines=Cybersecurity+%26+Computer+Engineering;Offensive+Security;Software+Engineering;AI+Engineering+%26+Automation" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:08080D,50:4C1D95,100:8B3DFF&text=DR3X0N&fontSize=55&fontColor=FFFFFF&fontAlignY=45&desc=CYBERSECURITY%20%7C%20COMPUTER%20ENGINEERING&descAlignY=68&animation=fadeIn" />
+</p><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=8B3DFF&center=true&vCenter=true&width=600&lines=Offensive+Security;Penetration+Testing;Software+Engineering;AI+Engineering+%26+Automation" />
 </p><p align="center">
   <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-8B3DFF?style=flat-square"/>
   <img src="https://img.shields.io/badge/BUILDING-TECHNOLOGY-2563EB?style=flat-square"/>
@@ -36,6 +38,8 @@ Technologies
   <a href="mailto:drexonkelvix@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
   </a>
+</p><p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:8B3DFF,100:08080D"/>
 </p><p align="center">
   <sub>DR3X0N © 2026 · Engineering the future.</sub>
 </p>
