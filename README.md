@@ -1,12 +1,12 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Cybersecurity+%26+Offensive+Security;Software+Developer;AI+Engineering+%26+Automation;Building+Secure+Digital+Solutions" alt="Typing SVG"/></div>---
+<div align="center"><img src="https://raw.githubusercontent.com/dr3x0n/dr3x0n/main/drexon.svg" width="100%" alt="dr3x0n Banner"/><h3>CYBERSECURITY • SOFTWARE DEVELOPMENT • AI ENGINEERING</h3><p>Building secure systems. Developing innovative software. Exploring intelligent technology.</p></div>---
 
 About Me
 
 I'm a technology enthusiast focused on Cybersecurity, Software Development, and AI Engineering.
 
-I enjoy exploring how systems work, identifying security weaknesses, developing software, and building intelligent solutions that solve real-world problems.
+I enjoy exploring how systems work, identifying vulnerabilities, developing software, and building intelligent solutions to real-world problems.
 
-My goal is to turn ideas into practical technology while continuously learning, experimenting, and improving.
+My goal is to transform ideas into practical technology through continuous learning, experimentation, and innovation.
 
 Tech Stack
 
